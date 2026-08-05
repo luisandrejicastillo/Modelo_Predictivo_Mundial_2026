@@ -181,8 +181,10 @@ The model provides:
 
 ### Dashboard
 
-> *(Add screenshot here)*
-![Dashboard](https://i.ibb.co/k66KDCyk/Whats-App-Image-2026-06-29-at-5-08-55-PM.jpg)
+<p align="center">
+  <img src="https://i.ibb.co/k66KDCyk/Whats-App-Image-2026-06-29-at-5-08-55-PM.jpg" alt="Dashboard" width="600">
+</p>
+
 ---
 
 ## 🚀 Future Improvements
@@ -200,14 +202,6 @@ The model provides:
 ## 📚 Dataset
 
 Historical international football results used for model training and evaluation.
-
-*(Include the dataset source and license here.)*
-
----
-
-## 📄 License
-
-This project is released under the MIT License.
 
 ---
 
