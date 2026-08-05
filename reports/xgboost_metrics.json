@@ -1,0 +1,58 @@
+{
+  "rows": 49433,
+  "features": 107,
+  "date_min": "1872-11-30",
+  "date_max": "2026-06-18",
+  "splits": {
+    "train": 34603,
+    "validation": 7415,
+    "test": 7415,
+    "train_validation": 42018
+  },
+  "home_goals": {
+    "target": "home_goals",
+    "best_params": {
+      "max_depth": 3,
+      "learning_rate": 0.06,
+      "reg_lambda": 3.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "min_child_weight": 3.0
+    },
+    "validation": {
+      "mae": 0.9862077571758128,
+      "rmse": 1.345729688794727
+    },
+    "test": {
+      "mae": 0.9667150999867155,
+      "rmse": 1.2685754200705357
+    },
+    "cv": {
+      "best_mean_rmse": 1.3690010922177944,
+      "best_mean_mae": 0.9969463816685041
+    }
+  },
+  "away_goals": {
+    "target": "away_goals",
+    "best_params": {
+      "max_depth": 3,
+      "learning_rate": 0.06,
+      "reg_lambda": 3.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "min_child_weight": 3.0
+    },
+    "validation": {
+      "mae": 0.8072903770096826,
+      "rmse": 1.1041857697869697
+    },
+    "test": {
+      "mae": 0.7793743448412336,
+      "rmse": 1.0398919374401043
+    },
+    "cv": {
+      "best_mean_rmse": 1.082125517759877,
+      "best_mean_mae": 0.7942126305367531
+    }
+  }
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="330" y="32" font-family="Arial" font-size="22" font-weight="700">XGBoost home goals feature importance</text>
+<text x="18" y="76.7" font-family="Arial" font-size="12">diff_avg_goals_against_3</text>
+<rect x="330" y="59.0" width="79.7" height="21.5" fill="#2f6f73"/>
+<text x="415.7" y="76.7" font-family="Arial" font-size="12">156.21</text>
+<text x="18" y="105.2" font-family="Arial" font-size="12">elo_home_after</text>
+<rect x="330" y="87.5" width="81.1" height="21.5" fill="#2f6f73"/>
+<text x="417.1" y="105.2" font-family="Arial" font-size="12">158.97</text>
+<text x="18" y="133.7" font-family="Arial" font-size="12">away_recent_form_index</text>
+<rect x="330" y="116.0" width="85.4" height="21.5" fill="#2f6f73"/>
+<text x="421.4" y="133.7" font-family="Arial" font-size="12">167.49</text>
+<text x="18" y="162.2" font-family="Arial" font-size="12">elo_home</text>
+<rect x="330" y="144.5" width="86.9" height="21.5" fill="#2f6f73"/>
+<text x="422.9" y="162.2" font-family="Arial" font-size="12">170.27</text>
+<text x="18" y="190.7" font-family="Arial" font-size="12">diff_defensive_form</text>
+<rect x="330" y="173.0" width="88.1" height="21.5" fill="#2f6f73"/>
+<text x="424.1" y="190.7" font-family="Arial" font-size="12">172.60</text>
+<text x="18" y="219.2" font-family="Arial" font-size="12">away_avg_goals_against_5</text>
+<rect x="330" y="201.5" width="92.0" height="21.5" fill="#2f6f73"/>
+<text x="428.0" y="219.2" font-family="Arial" font-size="12">180.28</text>
+<text x="18" y="247.7" font-family="Arial" font-size="12">away_avg_goals_for_10</text>
+<rect x="330" y="230.0" width="93.2" height="21.5" fill="#2f6f73"/>
+<text x="429.2" y="247.7" font-family="Arial" font-size="12">182.66</text>
+<text x="18" y="276.2" font-family="Arial" font-size="12">diff_avg_opponent_elo_10</text>
+<rect x="330" y="258.5" width="96.7" height="21.5" fill="#2f6f73"/>
+<text x="432.7" y="276.2" font-family="Arial" font-size="12">189.47</text>
+<text x="18" y="304.7" font-family="Arial" font-size="12">home_avg_opponent_rank_10</text>
+<rect x="330" y="287.0" width="97.3" height="21.5" fill="#2f6f73"/>
+<text x="433.3" y="304.7" font-family="Arial" font-size="12">190.66</text>
+<text x="18" y="333.2" font-family="Arial" font-size="12">diff_avg_goals_against_5</text>
+<rect x="330" y="315.5" width="97.5" height="21.5" fill="#2f6f73"/>
+<text x="433.5" y="333.2" font-family="Arial" font-size="12">191.19</text>
+<text x="18" y="361.7" font-family="Arial" font-size="12">away_defensive_form</text>
+<rect x="330" y="344.0" width="99.4" height="21.5" fill="#2f6f73"/>
+<text x="435.4" y="361.7" font-family="Arial" font-size="12">194.77</text>
+<text x="18" y="390.2" font-family="Arial" font-size="12">diff_avg_opponent_rank_10</text>
+<rect x="330" y="372.5" width="100.1" height="21.5" fill="#2f6f73"/>
+<text x="436.1" y="390.2" font-family="Arial" font-size="12">196.29</text>
+<text x="18" y="418.7" font-family="Arial" font-size="12">diff_avg_goals_for_10</text>
+<rect x="330" y="401.0" width="117.3" height="21.5" fill="#2f6f73"/>
+<text x="453.3" y="418.7" font-family="Arial" font-size="12">229.86</text>
+<text x="18" y="447.2" font-family="Arial" font-size="12">home_avg_goals_for_10</text>
+<rect x="330" y="429.5" width="143.6" height="21.5" fill="#2f6f73"/>
+<text x="479.6" y="447.2" font-family="Arial" font-size="12">281.42</text>
+<text x="18" y="475.7" font-family="Arial" font-size="12">elo_away_after</text>
+<rect x="330" y="458.0" width="147.1" height="21.5" fill="#2f6f73"/>
+<text x="483.1" y="475.7" font-family="Arial" font-size="12">288.34</text>
+<text x="18" y="504.2" font-family="Arial" font-size="12">dc_expected_goal_diff</text>
+<rect x="330" y="486.5" width="212.0" height="21.5" fill="#2f6f73"/>
+<text x="548.0" y="504.2" font-family="Arial" font-size="12">415.62</text>
+<text x="18" y="532.7" font-family="Arial" font-size="12">dc_expected_home_goals</text>
+<rect x="330" y="515.0" width="313.6" height="21.5" fill="#2f6f73"/>
+<text x="649.6" y="532.7" font-family="Arial" font-size="12">614.80</text>
+<text x="18" y="561.2" font-family="Arial" font-size="12">away_avg_goals_against_10</text>
+<rect x="330" y="543.5" width="426.1" height="21.5" fill="#2f6f73"/>
+<text x="762.1" y="561.2" font-family="Arial" font-size="12">835.32</text>
+<text x="18" y="589.7" font-family="Arial" font-size="12">elo_diff</text>
+<rect x="330" y="572.0" width="428.8" height="21.5" fill="#2f6f73"/>
+<text x="764.8" y="589.7" font-family="Arial" font-size="12">840.44</text>
+<text x="18" y="618.2" font-family="Arial" font-size="12">diff_avg_goals_against_10</text>
+<rect x="330" y="600.5" width="630.0" height="21.5" fill="#2f6f73"/>
+<text x="966.0" y="618.2" font-family="Arial" font-size="12">1234.91</text>
+</svg>

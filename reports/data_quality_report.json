@@ -1,0 +1,476 @@
+{
+  "raw_profile": {
+    "results": {
+      "rows": 49477,
+      "columns": 9,
+      "column_names": [
+        "date",
+        "home_team",
+        "away_team",
+        "home_score",
+        "away_score",
+        "tournament",
+        "city",
+        "country",
+        "neutral"
+      ],
+      "dtypes": {
+        "date": "str",
+        "home_team": "str",
+        "away_team": "str",
+        "home_score": "float64",
+        "away_score": "float64",
+        "tournament": "str",
+        "city": "str",
+        "country": "str",
+        "neutral": "bool"
+      },
+      "missing_values": {
+        "date": 0,
+        "home_team": 0,
+        "away_team": 0,
+        "home_score": 44,
+        "away_score": 44,
+        "tournament": 0,
+        "city": 0,
+        "country": 0,
+        "neutral": 0
+      },
+      "missing_percent": {
+        "date": 0.0,
+        "home_team": 0.0,
+        "away_team": 0.0,
+        "home_score": 0.0889,
+        "away_score": 0.0889,
+        "tournament": 0.0,
+        "city": 0.0,
+        "country": 0.0,
+        "neutral": 0.0
+      },
+      "duplicate_rows": 0
+    },
+    "goalscorers": {
+      "rows": 47690,
+      "columns": 8,
+      "column_names": [
+        "date",
+        "home_team",
+        "away_team",
+        "team",
+        "scorer",
+        "minute",
+        "own_goal",
+        "penalty"
+      ],
+      "dtypes": {
+        "date": "str",
+        "home_team": "str",
+        "away_team": "str",
+        "team": "str",
+        "scorer": "str",
+        "minute": "float64",
+        "own_goal": "bool",
+        "penalty": "bool"
+      },
+      "missing_values": {
+        "date": 0,
+        "home_team": 0,
+        "away_team": 0,
+        "team": 0,
+        "scorer": 48,
+        "minute": 256,
+        "own_goal": 0,
+        "penalty": 0
+      },
+      "missing_percent": {
+        "date": 0.0,
+        "home_team": 0.0,
+        "away_team": 0.0,
+        "team": 0.0,
+        "scorer": 0.1007,
+        "minute": 0.5368,
+        "own_goal": 0.0,
+        "penalty": 0.0
+      },
+      "duplicate_rows": 82
+    },
+    "shootouts": {
+      "rows": 678,
+      "columns": 5,
+      "column_names": [
+        "date",
+        "home_team",
+        "away_team",
+        "winner",
+        "first_shooter"
+      ],
+      "dtypes": {
+        "date": "str",
+        "home_team": "str",
+        "away_team": "str",
+        "winner": "str",
+        "first_shooter": "str"
+      },
+      "missing_values": {
+        "date": 0,
+        "home_team": 0,
+        "away_team": 0,
+        "winner": 0,
+        "first_shooter": 422
+      },
+      "missing_percent": {
+        "date": 0.0,
+        "home_team": 0.0,
+        "away_team": 0.0,
+        "winner": 0.0,
+        "first_shooter": 62.2419
+      },
+      "duplicate_rows": 0
+    },
+    "former_names": {
+      "rows": 36,
+      "columns": 4,
+      "column_names": [
+        "current",
+        "former",
+        "start_date",
+        "end_date"
+      ],
+      "dtypes": {
+        "current": "str",
+        "former": "str",
+        "start_date": "str",
+        "end_date": "str"
+      },
+      "missing_values": {
+        "current": 0,
+        "former": 0,
+        "start_date": 0,
+        "end_date": 0
+      },
+      "missing_percent": {
+        "current": 0.0,
+        "former": 0.0,
+        "start_date": 0.0,
+        "end_date": 0.0
+      },
+      "duplicate_rows": 0
+    }
+  },
+  "cleaned_profile": {
+    "results": {
+      "rows": 49433,
+      "columns": 15,
+      "column_names": [
+        "date",
+        "home_team",
+        "away_team",
+        "home_score",
+        "away_score",
+        "tournament",
+        "city",
+        "country",
+        "neutral",
+        "score_diff",
+        "total_goals",
+        "result_label",
+        "home_win",
+        "draw",
+        "away_win"
+      ],
+      "dtypes": {
+        "date": "datetime64[us]",
+        "home_team": "string",
+        "away_team": "string",
+        "home_score": "int64",
+        "away_score": "int64",
+        "tournament": "string",
+        "city": "string",
+        "country": "string",
+        "neutral": "bool",
+        "score_diff": "int64",
+        "total_goals": "int64",
+        "result_label": "str",
+        "home_win": "int8",
+        "draw": "int8",
+        "away_win": "int8"
+      },
+      "missing_values": {
+        "date": 0,
+        "home_team": 0,
+        "away_team": 0,
+        "home_score": 0,
+        "away_score": 0,
+        "tournament": 0,
+        "city": 0,
+        "country": 0,
+        "neutral": 0,
+        "score_diff": 0,
+        "total_goals": 0,
+        "result_label": 0,
+        "home_win": 0,
+        "draw": 0,
+        "away_win": 0
+      },
+      "missing_percent": {
+        "date": 0.0,
+        "home_team": 0.0,
+        "away_team": 0.0,
+        "home_score": 0.0,
+        "away_score": 0.0,
+        "tournament": 0.0,
+        "city": 0.0,
+        "country": 0.0,
+        "neutral": 0.0,
+        "score_diff": 0.0,
+        "total_goals": 0.0,
+        "result_label": 0.0,
+        "home_win": 0.0,
+        "draw": 0.0,
+        "away_win": 0.0
+      },
+      "duplicate_rows": 0
+    },
+    "goalscorers": {
+      "rows": 47608,
+      "columns": 8,
+      "column_names": [
+        "date",
+        "home_team",
+        "away_team",
+        "team",
+        "scorer",
+        "minute",
+        "own_goal",
+        "penalty"
+      ],
+      "dtypes": {
+        "date": "datetime64[us]",
+        "home_team": "string",
+        "away_team": "string",
+        "team": "string",
+        "scorer": "string",
+        "minute": "float64",
+        "own_goal": "bool",
+        "penalty": "bool"
+      },
+      "missing_values": {
+        "date": 0,
+        "home_team": 0,
+        "away_team": 0,
+        "team": 0,
+        "scorer": 11,
+        "minute": 184,
+        "own_goal": 0,
+        "penalty": 0
+      },
+      "missing_percent": {
+        "date": 0.0,
+        "home_team": 0.0,
+        "away_team": 0.0,
+        "team": 0.0,
+        "scorer": 0.0231,
+        "minute": 0.3865,
+        "own_goal": 0.0,
+        "penalty": 0.0
+      },
+      "duplicate_rows": 0
+    },
+    "shootouts": {
+      "rows": 678,
+      "columns": 5,
+      "column_names": [
+        "date",
+        "home_team",
+        "away_team",
+        "winner",
+        "first_shooter"
+      ],
+      "dtypes": {
+        "date": "datetime64[us]",
+        "home_team": "string",
+        "away_team": "string",
+        "winner": "string",
+        "first_shooter": "string"
+      },
+      "missing_values": {
+        "date": 0,
+        "home_team": 0,
+        "away_team": 0,
+        "winner": 0,
+        "first_shooter": 422
+      },
+      "missing_percent": {
+        "date": 0.0,
+        "home_team": 0.0,
+        "away_team": 0.0,
+        "winner": 0.0,
+        "first_shooter": 62.2419
+      },
+      "duplicate_rows": 0
+    },
+    "former_names": {
+      "rows": 36,
+      "columns": 4,
+      "column_names": [
+        "current",
+        "former",
+        "start_date",
+        "end_date"
+      ],
+      "dtypes": {
+        "current": "string",
+        "former": "string",
+        "start_date": "datetime64[us]",
+        "end_date": "datetime64[us]"
+      },
+      "missing_values": {
+        "current": 0,
+        "former": 0,
+        "start_date": 0,
+        "end_date": 0
+      },
+      "missing_percent": {
+        "current": 0.0,
+        "former": 0.0,
+        "start_date": 0.0,
+        "end_date": 0.0
+      },
+      "duplicate_rows": 0
+    }
+  },
+  "master_dataset": {
+    "rows": 49433,
+    "columns": 28,
+    "column_names": [
+      "date",
+      "home_team",
+      "away_team",
+      "home_score",
+      "away_score",
+      "score_diff",
+      "total_goals",
+      "result_label",
+      "home_win",
+      "draw",
+      "away_win",
+      "tournament",
+      "city",
+      "country",
+      "neutral",
+      "has_goalscorer_data",
+      "goal_event_count",
+      "home_goal_events",
+      "away_goal_events",
+      "own_goal_events",
+      "penalty_goal_events",
+      "missing_scorer_events",
+      "missing_minute_events",
+      "has_shootout",
+      "shootout_winner",
+      "first_shooter",
+      "home_shootout_win",
+      "away_shootout_win"
+    ],
+    "dtypes": {
+      "date": "datetime64[us]",
+      "home_team": "string",
+      "away_team": "string",
+      "home_score": "int64",
+      "away_score": "int64",
+      "score_diff": "int64",
+      "total_goals": "int64",
+      "result_label": "str",
+      "home_win": "int8",
+      "draw": "int8",
+      "away_win": "int8",
+      "tournament": "string",
+      "city": "string",
+      "country": "string",
+      "neutral": "bool",
+      "has_goalscorer_data": "bool",
+      "goal_event_count": "int64",
+      "home_goal_events": "int64",
+      "away_goal_events": "int64",
+      "own_goal_events": "int64",
+      "penalty_goal_events": "int64",
+      "missing_scorer_events": "int64",
+      "missing_minute_events": "int64",
+      "has_shootout": "bool",
+      "shootout_winner": "string",
+      "first_shooter": "string",
+      "home_shootout_win": "int8",
+      "away_shootout_win": "int8"
+    },
+    "missing_values": {
+      "date": 0,
+      "home_team": 0,
+      "away_team": 0,
+      "home_score": 0,
+      "away_score": 0,
+      "score_diff": 0,
+      "total_goals": 0,
+      "result_label": 0,
+      "home_win": 0,
+      "draw": 0,
+      "away_win": 0,
+      "tournament": 0,
+      "city": 0,
+      "country": 0,
+      "neutral": 0,
+      "has_goalscorer_data": 0,
+      "goal_event_count": 0,
+      "home_goal_events": 0,
+      "away_goal_events": 0,
+      "own_goal_events": 0,
+      "penalty_goal_events": 0,
+      "missing_scorer_events": 0,
+      "missing_minute_events": 0,
+      "has_shootout": 0,
+      "shootout_winner": 48756,
+      "first_shooter": 49177,
+      "home_shootout_win": 0,
+      "away_shootout_win": 0
+    },
+    "missing_percent": {
+      "date": 0.0,
+      "home_team": 0.0,
+      "away_team": 0.0,
+      "home_score": 0.0,
+      "away_score": 0.0,
+      "score_diff": 0.0,
+      "total_goals": 0.0,
+      "result_label": 0.0,
+      "home_win": 0.0,
+      "draw": 0.0,
+      "away_win": 0.0,
+      "tournament": 0.0,
+      "city": 0.0,
+      "country": 0.0,
+      "neutral": 0.0,
+      "has_goalscorer_data": 0.0,
+      "goal_event_count": 0.0,
+      "home_goal_events": 0.0,
+      "away_goal_events": 0.0,
+      "own_goal_events": 0.0,
+      "penalty_goal_events": 0.0,
+      "missing_scorer_events": 0.0,
+      "missing_minute_events": 0.0,
+      "has_shootout": 0.0,
+      "shootout_winner": 98.6305,
+      "first_shooter": 99.4821,
+      "home_shootout_win": 0.0,
+      "away_shootout_win": 0.0
+    },
+    "duplicate_rows": 0,
+    "date_min": "1872-11-30",
+    "date_max": "2026-06-18",
+    "target_distribution": {
+      "home_win": 24227,
+      "away_win": 13963,
+      "draw": 11243
+    },
+    "shootout_matches": 677,
+    "matches_with_goalscorer_data": 15467
+  }
+}

@@ -1,0 +1,1758 @@
+{
+  "match": {
+    "home_team": "Netherlands",
+    "away_team": "Sweden"
+  },
+  "model": {
+    "methodology": "Bivariate Poisson",
+    "expected_home_goals": 1.4464659690856934,
+    "expected_away_goals": 0.8733205199241638,
+    "lambda_shared": 0.2035195460629326,
+    "max_goals": 12
+  },
+  "matrix": {
+    "home_goals_axis": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "away_goals_axis": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "probabilities": [
+      [
+        0.1204805514511282,
+        0.08069799069330381,
+        0.027025796377509737,
+        0.006033968244343786,
+        0.0010103894515773025,
+        0.00013535196772911852,
+        1.5109813299832895e-05,
+        1.445795380441352e-06,
+        1.210493942279609e-07,
+        9.008778015466703e-09,
+        6.034088288059234e-10,
+        3.674216556097025e-11,
+        2.050828189542374e-12
+      ],
+      [
+        0.14975087046998944,
+        0.12482342601811143,
+        0.050015235370859154,
+        0.013000177056680065,
+        0.002483890432744935,
+        0.000373869246669788,
+        4.6327459424523936e-05,
+        4.8721885404200615e-06,
+        4.447055310920249e-07,
+        3.5833346174598e-08,
+        2.583467257674186e-09,
+        1.6847403418706537e-10,
+        1.0026818418763718e-11
+      ],
+      [
+        0.0930661543976091,
+        0.09281303002961955,
+        0.043785132451038475,
+        0.013168800785085519,
+        0.002866566430937026,
+        0.00048510984808436874,
+        6.683612467428497e-05,
+        7.74220641546782e-06,
+        7.721653746242914e-07,
+        6.752259863608859e-08,
+        5.251948867146329e-09,
+        3.6759514085766347e-10,
+        2.3375278524521817e-11
+      ],
+      [
+        0.038558747904330726,
+        0.04476746839401462,
+        0.024437279833983194,
+        0.0084264147040207,
+        0.002081032283221365,
+        0.00039545594974437523,
+        6.060101938846491e-05,
+        7.741868508241885e-06,
+        8.451501751909429e-07,
+        8.035923965899266e-08,
+        6.756686560574772e-09,
+        5.085917716123116e-10,
+        3.4622338343835533e-11
+      ],
+      [
+        0.01198161444598106,
+        0.01587275589459235,
+        0.009871321100998046,
+        0.0038617615285235093,
+        0.0010753879320312993,
+        0.00022876532595534,
+        3.895170891507165e-05,
+        5.489054931680791e-06,
+        6.565244879117359e-07,
+        6.79717023752106e-08,
+        6.188218842328242e-09,
+        5.018175262505067e-10,
+        3.663551952275863e-11
+      ],
+      [
+        0.002978500963534,
+        0.004433495579168829,
+        0.0030999878654859587,
+        0.0013617938935923553,
+        0.00042451870735370976,
+        0.00010064110147527834,
+        1.8994620511996337e-05,
+        2.95000706197579e-06,
+        3.866309463773835e-07,
+        4.36201500186063e-08,
+        4.3050388974963116e-09,
+        3.766311577983855e-10,
+        2.9533132619064044e-11
+      ],
+      [
+        0.0006170195197657383,
+        0.0010194634392769275,
+        0.0007925703060940324,
+        0.0003872574953531929,
+        0.0001341342806444549,
+        3.524822528393631e-05,
+        7.348621151597132e-06,
+        1.255412878302309e-06,
+        1.80157608327572e-07,
+        2.2150744022991672e-08,
+        2.371414304933444e-09,
+        2.2404865209769023e-10,
+        1.8893317302967773e-11
+      ],
+      [
+        0.00010956031500400663,
+        0.00019895913826091863,
+        0.00017037188047757548,
+        9.18062667938888e-05,
+        3.5076599142215205e-05,
+        1.0158657634686647e-05,
+        2.329663597691108e-06,
+        4.365712839234395e-07,
+        6.848961628067666e-08,
+        9.17111181675448e-09,
+        1.0650928994767876e-09,
+        1.0872994765358492e-10,
+        9.86880873309881e-12
+      ],
+      [
+        1.7022200204934615e-05,
+        3.3699151850653386e-05,
+        3.1531899115899775e-05,
+        1.8598034837402715e-05,
+        7.785337897405545e-06,
+        2.4706800880752145e-06,
+        6.203915532520837e-07,
+        1.2709584920356573e-07,
+        2.1747464137309823e-08,
+        3.167272030405564e-09,
+        3.9879424042873535e-10,
+        4.39890903659805e-11,
+        4.299383763025622e-12
+      ],
+      [
+        2.3508536507445297e-06,
+        5.038954523374567e-06,
+        5.116766367174777e-06,
+        3.2815242967747233e-06,
+        1.495757944374952e-06,
+        5.172657125259077e-07,
+        1.4154946133111177e-07,
+        3.158168204975044e-08,
+        5.877491366186406e-09,
+        9.291981633530926e-10,
+        1.2669796006099322e-10,
+        1.5093167256332072e-11,
+        1.5885048191622784e-12
+      ],
+      [
+        2.9219851362429133e-07,
+        6.741595168462691e-07,
+        7.385392190752005e-07,
+        5.120120855095913e-07,
+        2.5270013219428e-07,
+        9.473495449956121e-08,
+        2.812120796494961e-08,
+        6.806242085233995e-09,
+        1.373289646461763e-09,
+        2.3511279082541086e-10,
+        3.465887646702242e-11,
+        4.4545509572055105e-12,
+        5.046180931592794e-13
+      ],
+      [
+        3.3017008847443665e-08,
+        8.158293353308206e-08,
+        9.592448358673656e-08,
+        7.15191597131298e-08,
+        3.802701751180968e-08,
+        1.5379989911334232e-08,
+        4.930324526105141e-09,
+        1.2893645212578583e-09,
+        2.8110261394773554e-10,
+        5.197489889310602e-11,
+        8.266288635731828e-12,
+        1.1445933621864424e-12,
+        1.3943649478268724e-13
+      ],
+      [
+        3.4198644204867466e-09,
+        9.01023517230296e-09,
+        1.1319392946131252e-08,
+        9.034749258243506e-09,
+        5.151757692845523e-09,
+        2.2379787323791428e-09,
+        7.715214832725833e-10,
+        2.1716903576381426e-10,
+        5.0983864215394635e-11,
+        1.015099092115856e-11,
+        1.7377051434040272e-12,
+        2.587516280095461e-13,
+        3.3854934493983623e-14
+      ]
+    ]
+  },
+  "scores": [
+    {
+      "home_goals": 0,
+      "away_goals": 0,
+      "score": "0-0",
+      "probability": 0.1204805514511282,
+      "percentage": 12.04805514511282,
+      "implied_odds": 8.300094811614807
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 1,
+      "score": "0-1",
+      "probability": 0.08069799069330381,
+      "percentage": 8.069799069330381,
+      "implied_odds": 12.391882268798279
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 2,
+      "score": "0-2",
+      "probability": 0.027025796377509737,
+      "percentage": 2.702579637750974,
+      "implied_odds": 37.001684835906545
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 3,
+      "score": "0-3",
+      "probability": 0.006033968244343786,
+      "percentage": 0.6033968244343786,
+      "implied_odds": 165.72841611113802
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 4,
+      "score": "0-4",
+      "probability": 0.0010103894515773025,
+      "percentage": 0.10103894515773025,
+      "implied_odds": 989.7173792134472
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 5,
+      "score": "0-5",
+      "probability": 0.00013535196772911852,
+      "percentage": 0.013535196772911852,
+      "implied_odds": 7388.145268795144
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 6,
+      "score": "0-6",
+      "probability": 1.5109813299832895e-05,
+      "percentage": 0.0015109813299832894,
+      "implied_odds": 66182.15461411819
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 7,
+      "score": "0-7",
+      "probability": 1.445795380441352e-06,
+      "percentage": 0.0001445795380441352,
+      "implied_odds": 691660.8072815492
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 8,
+      "score": "0-8",
+      "probability": 1.210493942279609e-07,
+      "percentage": 1.210493942279609e-05,
+      "implied_odds": 8261090.494321635
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 9,
+      "score": "0-9",
+      "probability": 9.008778015466703e-09,
+      "percentage": 9.008778015466703e-07,
+      "implied_odds": 111002846.1444107
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 10,
+      "score": "0-10",
+      "probability": 6.034088288059234e-10,
+      "percentage": 6.034088288059233e-08,
+      "implied_odds": 1657251190.6709833
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 11,
+      "score": "0-11",
+      "probability": 3.674216556097025e-11,
+      "percentage": 3.674216556097025e-09,
+      "implied_odds": 27216686461.78712
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 12,
+      "score": "0-12",
+      "probability": 2.050828189542374e-12,
+      "percentage": 2.050828189542374e-10,
+      "implied_odds": 487607886949.8775
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 0,
+      "score": "1-0",
+      "probability": 0.14975087046998944,
+      "percentage": 14.975087046998944,
+      "implied_odds": 6.677757510600936
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 1,
+      "score": "1-1",
+      "probability": 0.12482342601811143,
+      "percentage": 12.482342601811142,
+      "implied_odds": 8.011316720748423
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 2,
+      "score": "1-2",
+      "probability": 0.050015235370859154,
+      "percentage": 5.001523537085915,
+      "implied_odds": 19.993907708022892
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 3,
+      "score": "1-3",
+      "probability": 0.013000177056680065,
+      "percentage": 1.3000177056680065,
+      "implied_odds": 76.92202926468265
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 4,
+      "score": "1-4",
+      "probability": 0.002483890432744935,
+      "percentage": 0.2483890432744935,
+      "implied_odds": 402.5942476435666
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 5,
+      "score": "1-5",
+      "probability": 0.000373869246669788,
+      "percentage": 0.0373869246669788,
+      "implied_odds": 2674.7318986715927
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 6,
+      "score": "1-6",
+      "probability": 4.6327459424523936e-05,
+      "percentage": 0.004632745942452394,
+      "implied_odds": 21585.470311170124
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 7,
+      "score": "1-7",
+      "probability": 4.8721885404200615e-06,
+      "percentage": 0.00048721885404200615,
+      "implied_odds": 205246.57280889706
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 8,
+      "score": "1-8",
+      "probability": 4.447055310920249e-07,
+      "percentage": 4.447055310920249e-05,
+      "implied_odds": 2248679.024846816
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 9,
+      "score": "1-9",
+      "probability": 3.5833346174598e-08,
+      "percentage": 3.5833346174598e-06,
+      "implied_odds": 27906966.74342104
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 10,
+      "score": "1-10",
+      "probability": 2.583467257674186e-09,
+      "percentage": 2.583467257674186e-07,
+      "implied_odds": 387076707.48661566
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 11,
+      "score": "1-11",
+      "probability": 1.6847403418706537e-10,
+      "percentage": 1.684740341870654e-08,
+      "implied_odds": 5935632780.596022
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 12,
+      "score": "1-12",
+      "probability": 1.0026818418763718e-11,
+      "percentage": 1.0026818418763718e-09,
+      "implied_odds": 99732533116.2522
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 0,
+      "score": "2-0",
+      "probability": 0.0930661543976091,
+      "percentage": 9.30661543976091,
+      "implied_odds": 10.745044817557115
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 1,
+      "score": "2-1",
+      "probability": 0.09281303002961955,
+      "percentage": 9.281303002961955,
+      "implied_odds": 10.77434924472209
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 2,
+      "score": "2-2",
+      "probability": 0.043785132451038475,
+      "percentage": 4.378513245103847,
+      "implied_odds": 22.8388026716197
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 3,
+      "score": "2-3",
+      "probability": 0.013168800785085519,
+      "percentage": 1.316880078508552,
+      "implied_odds": 75.93705883473929
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 4,
+      "score": "2-4",
+      "probability": 0.002866566430937026,
+      "percentage": 0.2866566430937026,
+      "implied_odds": 348.8494071540212
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 5,
+      "score": "2-5",
+      "probability": 0.00048510984808436874,
+      "percentage": 0.04851098480843687,
+      "implied_odds": 2061.388784311143
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 6,
+      "score": "2-6",
+      "probability": 6.683612467428497e-05,
+      "percentage": 0.006683612467428497,
+      "implied_odds": 14961.968619116355
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 7,
+      "score": "2-7",
+      "probability": 7.74220641546782e-06,
+      "percentage": 0.0007742206415467821,
+      "implied_odds": 129162.14659456031
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 8,
+      "score": "2-8",
+      "probability": 7.721653746242914e-07,
+      "percentage": 7.721653746242914e-05,
+      "implied_odds": 1295059.3653419968
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 9,
+      "score": "2-9",
+      "probability": 6.752259863608859e-08,
+      "percentage": 6.752259863608859e-06,
+      "implied_odds": 14809856.554684393
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 10,
+      "score": "2-10",
+      "probability": 5.251948867146329e-09,
+      "percentage": 5.251948867146329e-07,
+      "implied_odds": 190405509.51581421
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 11,
+      "score": "2-11",
+      "probability": 3.6759514085766347e-10,
+      "percentage": 3.6759514085766344e-08,
+      "implied_odds": 2720384164.1291175
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 12,
+      "score": "2-12",
+      "probability": 2.3375278524521817e-11,
+      "percentage": 2.3375278524521815e-09,
+      "implied_odds": 42780238915.6968
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 0,
+      "score": "3-0",
+      "probability": 0.038558747904330726,
+      "percentage": 3.855874790433073,
+      "implied_odds": 25.934452085454907
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 1,
+      "score": "3-1",
+      "probability": 0.04476746839401462,
+      "percentage": 4.476746839401462,
+      "implied_odds": 22.337649098194245
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 2,
+      "score": "3-2",
+      "probability": 0.024437279833983194,
+      "percentage": 2.443727983398319,
+      "implied_odds": 40.92108478495102
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 3,
+      "score": "3-3",
+      "probability": 0.0084264147040207,
+      "percentage": 0.8426414704020699,
+      "implied_odds": 118.6744345163603
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 4,
+      "score": "3-4",
+      "probability": 0.002081032283221365,
+      "percentage": 0.20810322832213649,
+      "implied_odds": 480.530748159291
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 5,
+      "score": "3-5",
+      "probability": 0.00039545594974437523,
+      "percentage": 0.03954559497443752,
+      "implied_odds": 2528.726652479006
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 6,
+      "score": "3-6",
+      "probability": 6.060101938846491e-05,
+      "percentage": 0.006060101938846491,
+      "implied_odds": 16501.372585662226
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 7,
+      "score": "3-7",
+      "probability": 7.741868508241885e-06,
+      "percentage": 0.0007741868508241885,
+      "implied_odds": 129167.78409958965
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 8,
+      "score": "3-8",
+      "probability": 8.451501751909429e-07,
+      "percentage": 8.451501751909429e-05,
+      "implied_odds": 1183221.668000095
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 9,
+      "score": "3-9",
+      "probability": 8.035923965899266e-08,
+      "percentage": 8.035923965899266e-06,
+      "implied_odds": 12444119.733381454
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 10,
+      "score": "3-10",
+      "probability": 6.756686560574772e-09,
+      "percentage": 6.756686560574772e-07,
+      "implied_odds": 148001537.5931443
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 11,
+      "score": "3-11",
+      "probability": 5.085917716123116e-10,
+      "percentage": 5.0859177161231166e-08,
+      "implied_odds": 1966213485.5816703
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 12,
+      "score": "3-12",
+      "probability": 3.4622338343835533e-11,
+      "percentage": 3.4622338343835533e-09,
+      "implied_odds": 28883086695.906223
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 0,
+      "score": "4-0",
+      "probability": 0.01198161444598106,
+      "percentage": 1.198161444598106,
+      "implied_odds": 83.46120671037163
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 1,
+      "score": "4-1",
+      "probability": 0.01587275589459235,
+      "percentage": 1.587275589459235,
+      "implied_odds": 63.00103187126361
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 2,
+      "score": "4-2",
+      "probability": 0.009871321100998046,
+      "percentage": 0.9871321100998045,
+      "implied_odds": 101.30356309642227
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 3,
+      "score": "4-3",
+      "probability": 0.0038617615285235093,
+      "percentage": 0.3861761528523509,
+      "implied_odds": 258.9491848768653
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 4,
+      "score": "4-4",
+      "probability": 0.0010753879320312993,
+      "percentage": 0.10753879320312992,
+      "implied_odds": 929.8969889973574
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 5,
+      "score": "4-5",
+      "probability": 0.00022876532595534,
+      "percentage": 0.022876532595534,
+      "implied_odds": 4371.291828531837
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 6,
+      "score": "4-6",
+      "probability": 3.895170891507165e-05,
+      "percentage": 0.0038951708915071653,
+      "implied_odds": 25672.814565860248
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 7,
+      "score": "4-7",
+      "probability": 5.489054931680791e-06,
+      "percentage": 0.0005489054931680791,
+      "implied_odds": 182180.723721377
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 8,
+      "score": "4-8",
+      "probability": 6.565244879117359e-07,
+      "percentage": 6.565244879117359e-05,
+      "implied_odds": 1523172.4305985698
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 9,
+      "score": "4-9",
+      "probability": 6.79717023752106e-08,
+      "percentage": 6.797170237521059e-06,
+      "implied_odds": 14712004.629219083
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 10,
+      "score": "4-10",
+      "probability": 6.188218842328242e-09,
+      "percentage": 6.188218842328242e-07,
+      "implied_odds": 161597387.79111472
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 11,
+      "score": "4-11",
+      "probability": 5.018175262505067e-10,
+      "percentage": 5.018175262505067e-08,
+      "implied_odds": 1992756226.4949694
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 12,
+      "score": "4-12",
+      "probability": 3.663551952275863e-11,
+      "percentage": 3.663551952275863e-09,
+      "implied_odds": 27295914266.447956
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 0,
+      "score": "5-0",
+      "probability": 0.002978500963534,
+      "percentage": 0.2978500963534,
+      "implied_odds": 335.7393575637784
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 1,
+      "score": "5-1",
+      "probability": 0.004433495579168829,
+      "percentage": 0.4433495579168829,
+      "implied_odds": 225.55565515810784
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 2,
+      "score": "5-2",
+      "probability": 0.0030999878654859587,
+      "percentage": 0.30999878654859586,
+      "implied_odds": 322.58190786280335
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 3,
+      "score": "5-3",
+      "probability": 0.0013617938935923553,
+      "percentage": 0.13617938935923554,
+      "implied_odds": 734.325513358003
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 4,
+      "score": "5-4",
+      "probability": 0.00042451870735370976,
+      "percentage": 0.042451870735370975,
+      "implied_odds": 2355.608793387751
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 5,
+      "score": "5-5",
+      "probability": 0.00010064110147527834,
+      "percentage": 0.010064110147527833,
+      "implied_odds": 9936.298245360937
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 6,
+      "score": "5-6",
+      "probability": 1.8994620511996337e-05,
+      "percentage": 0.0018994620511996337,
+      "implied_odds": 52646.484796494624
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 7,
+      "score": "5-7",
+      "probability": 2.95000706197579e-06,
+      "percentage": 0.000295000706197579,
+      "implied_odds": 338982.23936123133
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 8,
+      "score": "5-8",
+      "probability": 3.866309463773835e-07,
+      "percentage": 3.866309463773835e-05,
+      "implied_odds": 2586445.8325690203
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 9,
+      "score": "5-9",
+      "probability": 4.36201500186063e-08,
+      "percentage": 4.36201500186063e-06,
+      "implied_odds": 22925184.795867212
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 10,
+      "score": "5-10",
+      "probability": 4.3050388974963116e-09,
+      "percentage": 4.3050388974963117e-07,
+      "implied_odds": 232285938.3643599
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 11,
+      "score": "5-11",
+      "probability": 3.766311577983855e-10,
+      "percentage": 3.766311577983855e-08,
+      "implied_odds": 2655117558.1052437
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 12,
+      "score": "5-12",
+      "probability": 2.9533132619064044e-11,
+      "percentage": 2.9533132619064045e-09,
+      "implied_odds": 33860275267.733917
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 0,
+      "score": "6-0",
+      "probability": 0.0006170195197657383,
+      "percentage": 0.06170195197657383,
+      "implied_odds": 1620.6942697366635
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 1,
+      "score": "6-1",
+      "probability": 0.0010194634392769275,
+      "percentage": 0.10194634392769275,
+      "implied_odds": 980.9081537139456
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 2,
+      "score": "6-2",
+      "probability": 0.0007925703060940324,
+      "percentage": 0.07925703060940324,
+      "implied_odds": 1261.7177205745047
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 3,
+      "score": "6-3",
+      "probability": 0.0003872574953531929,
+      "percentage": 0.038725749535319286,
+      "implied_odds": 2582.2611879673595
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 4,
+      "score": "6-4",
+      "probability": 0.0001341342806444549,
+      "percentage": 0.013413428064445489,
+      "implied_odds": 7455.215737509083
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 5,
+      "score": "6-5",
+      "probability": 3.524822528393631e-05,
+      "percentage": 0.003524822528393631,
+      "implied_odds": 28370.222669217066
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 6,
+      "score": "6-6",
+      "probability": 7.348621151597132e-06,
+      "percentage": 0.0007348621151597132,
+      "implied_odds": 136079.95015264358
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 7,
+      "score": "6-7",
+      "probability": 1.255412878302309e-06,
+      "percentage": 0.0001255412878302309,
+      "implied_odds": 796550.6944235724
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 8,
+      "score": "6-8",
+      "probability": 1.80157608327572e-07,
+      "percentage": 1.8015760832757198e-05,
+      "implied_odds": 5550695.356599915
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 9,
+      "score": "6-9",
+      "probability": 2.2150744022991672e-08,
+      "percentage": 2.2150744022991672e-06,
+      "implied_odds": 45145210.42552955
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 10,
+      "score": "6-10",
+      "probability": 2.371414304933444e-09,
+      "percentage": 2.371414304933444e-07,
+      "implied_odds": 421689283.8672768
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 11,
+      "score": "6-11",
+      "probability": 2.2404865209769023e-10,
+      "percentage": 2.2404865209769024e-08,
+      "implied_odds": 4463316295.980114
+    },
+    {
+      "home_goals": 6,
+      "away_goals": 12,
+      "score": "6-12",
+      "probability": 1.8893317302967773e-11,
+      "percentage": 1.8893317302967773e-09,
+      "implied_odds": 52928767561.79389
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 0,
+      "score": "7-0",
+      "probability": 0.00010956031500400663,
+      "percentage": 0.010956031500400663,
+      "implied_odds": 9127.392523136044
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 1,
+      "score": "7-1",
+      "probability": 0.00019895913826091863,
+      "percentage": 0.019895913826091863,
+      "implied_odds": 5026.157676098203
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 2,
+      "score": "7-2",
+      "probability": 0.00017037188047757548,
+      "percentage": 0.017037188047757546,
+      "implied_odds": 5869.513191947312
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 3,
+      "score": "7-3",
+      "probability": 9.18062667938888e-05,
+      "percentage": 0.009180626679388881,
+      "implied_odds": 10892.502602736988
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 4,
+      "score": "7-4",
+      "probability": 3.5076599142215205e-05,
+      "percentage": 0.0035076599142215203,
+      "implied_odds": 28509.0352102147
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 5,
+      "score": "7-5",
+      "probability": 1.0158657634686647e-05,
+      "percentage": 0.0010158657634686647,
+      "implied_odds": 98438.20275874923
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 6,
+      "score": "7-6",
+      "probability": 2.329663597691108e-06,
+      "percentage": 0.0002329663597691108,
+      "implied_odds": 429246.52339980926
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 7,
+      "score": "7-7",
+      "probability": 4.365712839234395e-07,
+      "percentage": 4.365712839234395e-05,
+      "implied_odds": 2290576.675160723
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 8,
+      "score": "7-8",
+      "probability": 6.848961628067666e-08,
+      "percentage": 6.848961628067666e-06,
+      "implied_odds": 14600753.432489814
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 9,
+      "score": "7-9",
+      "probability": 9.17111181675448e-09,
+      "percentage": 9.17111181675448e-07,
+      "implied_odds": 109038033.77177504
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 10,
+      "score": "7-10",
+      "probability": 1.0650928994767876e-09,
+      "percentage": 1.0650928994767876e-07,
+      "implied_odds": 938885237.6081339
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 11,
+      "score": "7-11",
+      "probability": 1.0872994765358492e-10,
+      "percentage": 1.0872994765358492e-08,
+      "implied_odds": 9197098146.18888
+    },
+    {
+      "home_goals": 7,
+      "away_goals": 12,
+      "score": "7-12",
+      "probability": 9.86880873309881e-12,
+      "percentage": 9.868808733098809e-10,
+      "implied_odds": 101329352614.37575
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 0,
+      "score": "8-0",
+      "probability": 1.7022200204934615e-05,
+      "percentage": 0.0017022200204934615,
+      "implied_odds": 58746.81227812766
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 1,
+      "score": "8-1",
+      "probability": 3.3699151850653386e-05,
+      "percentage": 0.0033699151850653387,
+      "implied_odds": 29674.3373373835
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 2,
+      "score": "8-2",
+      "probability": 3.1531899115899775e-05,
+      "percentage": 0.0031531899115899774,
+      "implied_odds": 31713.916003738446
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 3,
+      "score": "8-3",
+      "probability": 1.8598034837402715e-05,
+      "percentage": 0.0018598034837402715,
+      "implied_odds": 53769.121777796056
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 4,
+      "score": "8-4",
+      "probability": 7.785337897405545e-06,
+      "percentage": 0.0007785337897405545,
+      "implied_odds": 128446.57652344786
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 5,
+      "score": "8-5",
+      "probability": 2.4706800880752145e-06,
+      "percentage": 0.00024706800880752147,
+      "implied_odds": 404746.85687820107
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 6,
+      "score": "8-6",
+      "probability": 6.203915532520837e-07,
+      "percentage": 6.203915532520836e-05,
+      "implied_odds": 1611885.2598137648
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 7,
+      "score": "8-7",
+      "probability": 1.2709584920356573e-07,
+      "percentage": 1.2709584920356574e-05,
+      "implied_odds": 7868077.5671778945
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 8,
+      "score": "8-8",
+      "probability": 2.1747464137309823e-08,
+      "percentage": 2.1747464137309825e-06,
+      "implied_odds": 45982372.64290533
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 9,
+      "score": "8-9",
+      "probability": 3.167272030405564e-09,
+      "percentage": 3.167272030405564e-07,
+      "implied_odds": 315729116.53943145
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 10,
+      "score": "8-10",
+      "probability": 3.9879424042873535e-10,
+      "percentage": 3.987942404287354e-08,
+      "implied_odds": 2507558782.506289
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 11,
+      "score": "8-11",
+      "probability": 4.39890903659805e-11,
+      "percentage": 4.39890903659805e-09,
+      "implied_odds": 22732909266.370335
+    },
+    {
+      "home_goals": 8,
+      "away_goals": 12,
+      "score": "8-12",
+      "probability": 4.299383763025622e-12,
+      "percentage": 4.2993837630256226e-10,
+      "implied_odds": 232591472433.77643
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 0,
+      "score": "9-0",
+      "probability": 2.3508536507445297e-06,
+      "percentage": 0.00023508536507445296,
+      "implied_odds": 425377.3941577749
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 1,
+      "score": "9-1",
+      "probability": 5.038954523374567e-06,
+      "percentage": 0.0005038954523374567,
+      "implied_odds": 198453.86485653458
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 2,
+      "score": "9-2",
+      "probability": 5.116766367174777e-06,
+      "percentage": 0.0005116766367174778,
+      "implied_odds": 195435.93125830955
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 3,
+      "score": "9-3",
+      "probability": 3.2815242967747233e-06,
+      "percentage": 0.0003281524296774723,
+      "implied_odds": 304736.43025677407
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 4,
+      "score": "9-4",
+      "probability": 1.495757944374952e-06,
+      "percentage": 0.00014957579443749522,
+      "implied_odds": 668557.371706209
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 5,
+      "score": "9-5",
+      "probability": 5.172657125259077e-07,
+      "percentage": 5.172657125259076e-05,
+      "implied_odds": 1933242.3854595122
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 6,
+      "score": "9-6",
+      "probability": 1.4154946133111177e-07,
+      "percentage": 1.4154946133111177e-05,
+      "implied_odds": 7064668.354058975
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 7,
+      "score": "9-7",
+      "probability": 3.158168204975044e-08,
+      "percentage": 3.158168204975044e-06,
+      "implied_odds": 31663924.62645611
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 8,
+      "score": "9-8",
+      "probability": 5.877491366186406e-09,
+      "percentage": 5.877491366186405e-07,
+      "implied_odds": 170140615.73157993
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 9,
+      "score": "9-9",
+      "probability": 9.291981633530926e-10,
+      "percentage": 9.291981633530925e-08,
+      "implied_odds": 1076196703.1783757
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 10,
+      "score": "9-10",
+      "probability": 1.2669796006099322e-10,
+      "percentage": 1.2669796006099322e-08,
+      "implied_odds": 7892786904.529429
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 11,
+      "score": "9-11",
+      "probability": 1.5093167256332072e-11,
+      "percentage": 1.509316725633207e-09,
+      "implied_odds": 66255145988.69019
+    },
+    {
+      "home_goals": 9,
+      "away_goals": 12,
+      "score": "9-12",
+      "probability": 1.5885048191622784e-12,
+      "percentage": 1.5885048191622783e-10,
+      "implied_odds": 629522799010.0558
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 0,
+      "score": "10-0",
+      "probability": 2.9219851362429133e-07,
+      "percentage": 2.9219851362429132e-05,
+      "implied_odds": 3422330.8927772283
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 1,
+      "score": "10-1",
+      "probability": 6.741595168462691e-07,
+      "percentage": 6.74159516846269e-05,
+      "implied_odds": 1483328.463088408
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 2,
+      "score": "10-2",
+      "probability": 7.385392190752005e-07,
+      "percentage": 7.385392190752005e-05,
+      "implied_odds": 1354024.2334756453
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 3,
+      "score": "10-3",
+      "probability": 5.120120855095913e-07,
+      "percentage": 5.120120855095913e-05,
+      "implied_odds": 1953078.8985278113
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 4,
+      "score": "10-4",
+      "probability": 2.5270013219428e-07,
+      "percentage": 2.5270013219428e-05,
+      "implied_odds": 3957259.5048394497
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 5,
+      "score": "10-5",
+      "probability": 9.473495449956121e-08,
+      "percentage": 9.47349544995612e-06,
+      "implied_odds": 10555765.876307374
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 6,
+      "score": "10-6",
+      "probability": 2.812120796494961e-08,
+      "percentage": 2.812120796494961e-06,
+      "implied_odds": 35560350.083339386
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 7,
+      "score": "10-7",
+      "probability": 6.806242085233995e-09,
+      "percentage": 6.806242085233995e-07,
+      "implied_odds": 146923954.1404911
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 8,
+      "score": "10-8",
+      "probability": 1.373289646461763e-09,
+      "percentage": 1.3732896464617632e-07,
+      "implied_odds": 728178503.7675542
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 9,
+      "score": "10-9",
+      "probability": 2.3511279082541086e-10,
+      "percentage": 2.3511279082541085e-08,
+      "implied_odds": 4253277741.671554
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 10,
+      "score": "10-10",
+      "probability": 3.465887646702242e-11,
+      "percentage": 3.4658876467022422e-09,
+      "implied_odds": 28852637532.883965
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 11,
+      "score": "10-11",
+      "probability": 4.4545509572055105e-12,
+      "percentage": 4.4545509572055103e-10,
+      "implied_odds": 224489518608.47803
+    },
+    {
+      "home_goals": 10,
+      "away_goals": 12,
+      "score": "10-12",
+      "probability": 5.046180931592794e-13,
+      "percentage": 5.046180931592794e-11,
+      "implied_odds": 1981696680234.4849
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 0,
+      "score": "11-0",
+      "probability": 3.3017008847443665e-08,
+      "percentage": 3.3017008847443665e-06,
+      "implied_odds": 30287419.572758324
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 1,
+      "score": "11-1",
+      "probability": 8.158293353308206e-08,
+      "percentage": 8.158293353308205e-06,
+      "implied_odds": 12257465.583711792
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 2,
+      "score": "11-2",
+      "probability": 9.592448358673656e-08,
+      "percentage": 9.592448358673656e-06,
+      "implied_odds": 10424867.172683634
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 3,
+      "score": "11-3",
+      "probability": 7.15191597131298e-08,
+      "percentage": 7.15191597131298e-06,
+      "implied_odds": 13982267.185619852
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 4,
+      "score": "11-4",
+      "probability": 3.802701751180968e-08,
+      "percentage": 3.8027017511809683e-06,
+      "implied_odds": 26297092.57870249
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 5,
+      "score": "11-5",
+      "probability": 1.5379989911334232e-08,
+      "percentage": 1.5379989911334231e-06,
+      "implied_odds": 65019548.50198265
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 6,
+      "score": "11-6",
+      "probability": 4.930324526105141e-09,
+      "percentage": 4.930324526105141e-07,
+      "implied_odds": 202826405.17985946
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 7,
+      "score": "11-7",
+      "probability": 1.2893645212578583e-09,
+      "percentage": 1.2893645212578583e-07,
+      "implied_odds": 775575861.9947411
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 8,
+      "score": "11-8",
+      "probability": 2.8110261394773554e-10,
+      "percentage": 2.8110261394773554e-08,
+      "implied_odds": 3557419783.317727
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 9,
+      "score": "11-9",
+      "probability": 5.197489889310602e-11,
+      "percentage": 5.197489889310602e-09,
+      "implied_odds": 19240056667.67426
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 10,
+      "score": "11-10",
+      "probability": 8.266288635731828e-12,
+      "percentage": 8.266288635731828e-10,
+      "implied_odds": 120973273988.6923
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 11,
+      "score": "11-11",
+      "probability": 1.1445933621864424e-12,
+      "percentage": 1.1445933621864425e-10,
+      "implied_odds": 873672723463.7854
+    },
+    {
+      "home_goals": 11,
+      "away_goals": 12,
+      "score": "11-12",
+      "probability": 1.3943649478268724e-13,
+      "percentage": 1.3943649478268724e-11,
+      "implied_odds": 7171723597602.673
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 0,
+      "score": "12-0",
+      "probability": 3.4198644204867466e-09,
+      "percentage": 3.4198644204867466e-07,
+      "implied_odds": 292409252.83747673
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 1,
+      "score": "12-1",
+      "probability": 9.01023517230296e-09,
+      "percentage": 9.010235172302961e-07,
+      "implied_odds": 110984894.49797636
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 2,
+      "score": "12-2",
+      "probability": 1.1319392946131252e-08,
+      "percentage": 1.1319392946131252e-06,
+      "implied_odds": 88343960.20696327
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 3,
+      "score": "12-3",
+      "probability": 9.034749258243506e-09,
+      "percentage": 9.034749258243507e-07,
+      "implied_odds": 110683757.94575347
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 4,
+      "score": "12-4",
+      "probability": 5.151757692845523e-09,
+      "percentage": 5.151757692845523e-07,
+      "implied_odds": 194108508.1289333
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 5,
+      "score": "12-5",
+      "probability": 2.2379787323791428e-09,
+      "percentage": 2.237978732379143e-07,
+      "implied_odds": 446831770.79923517
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 6,
+      "score": "12-6",
+      "probability": 7.715214832725833e-10,
+      "percentage": 7.715214832725832e-08,
+      "implied_odds": 1296140187.5139928
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 7,
+      "score": "12-7",
+      "probability": 2.1716903576381426e-10,
+      "percentage": 2.1716903576381427e-08,
+      "implied_odds": 4604708016.881221
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 8,
+      "score": "12-8",
+      "probability": 5.0983864215394635e-11,
+      "percentage": 5.098386421539463e-09,
+      "implied_odds": 19614048785.616547
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 9,
+      "score": "12-9",
+      "probability": 1.015099092115856e-11,
+      "percentage": 1.015099092115856e-09,
+      "implied_odds": 98512549933.97899
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 10,
+      "score": "12-10",
+      "probability": 1.7377051434040272e-12,
+      "percentage": 1.7377051434040272e-10,
+      "implied_odds": 575471623477.5475
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 11,
+      "score": "12-11",
+      "probability": 2.587516280095461e-13,
+      "percentage": 2.5875162800954613e-11,
+      "implied_odds": 3864709983440.595
+    },
+    {
+      "home_goals": 12,
+      "away_goals": 12,
+      "score": "12-12",
+      "probability": 3.3854934493983623e-14,
+      "percentage": 3.385493449398362e-12,
+      "implied_odds": 29537791608420.05
+    }
+  ],
+  "top_scores": [
+    {
+      "home_goals": 1,
+      "away_goals": 0,
+      "score": "1-0",
+      "probability": 0.14975087046998944,
+      "percentage": 14.975087046998944,
+      "implied_odds": 6.677757510600936
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 1,
+      "score": "1-1",
+      "probability": 0.12482342601811143,
+      "percentage": 12.482342601811142,
+      "implied_odds": 8.011316720748423
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 0,
+      "score": "0-0",
+      "probability": 0.1204805514511282,
+      "percentage": 12.04805514511282,
+      "implied_odds": 8.300094811614807
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 0,
+      "score": "2-0",
+      "probability": 0.0930661543976091,
+      "percentage": 9.30661543976091,
+      "implied_odds": 10.745044817557115
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 1,
+      "score": "2-1",
+      "probability": 0.09281303002961955,
+      "percentage": 9.281303002961955,
+      "implied_odds": 10.77434924472209
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 1,
+      "score": "0-1",
+      "probability": 0.08069799069330381,
+      "percentage": 8.069799069330381,
+      "implied_odds": 12.391882268798279
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 2,
+      "score": "1-2",
+      "probability": 0.050015235370859154,
+      "percentage": 5.001523537085915,
+      "implied_odds": 19.993907708022892
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 1,
+      "score": "3-1",
+      "probability": 0.04476746839401462,
+      "percentage": 4.476746839401462,
+      "implied_odds": 22.337649098194245
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 2,
+      "score": "2-2",
+      "probability": 0.043785132451038475,
+      "percentage": 4.378513245103847,
+      "implied_odds": 22.8388026716197
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 0,
+      "score": "3-0",
+      "probability": 0.038558747904330726,
+      "percentage": 3.855874790433073,
+      "implied_odds": 25.934452085454907
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 2,
+      "score": "0-2",
+      "probability": 0.027025796377509737,
+      "percentage": 2.702579637750974,
+      "implied_odds": 37.001684835906545
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 2,
+      "score": "3-2",
+      "probability": 0.024437279833983194,
+      "percentage": 2.443727983398319,
+      "implied_odds": 40.92108478495102
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 1,
+      "score": "4-1",
+      "probability": 0.01587275589459235,
+      "percentage": 1.587275589459235,
+      "implied_odds": 63.00103187126361
+    },
+    {
+      "home_goals": 2,
+      "away_goals": 3,
+      "score": "2-3",
+      "probability": 0.013168800785085519,
+      "percentage": 1.316880078508552,
+      "implied_odds": 75.93705883473929
+    },
+    {
+      "home_goals": 1,
+      "away_goals": 3,
+      "score": "1-3",
+      "probability": 0.013000177056680065,
+      "percentage": 1.3000177056680065,
+      "implied_odds": 76.92202926468265
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 0,
+      "score": "4-0",
+      "probability": 0.01198161444598106,
+      "percentage": 1.198161444598106,
+      "implied_odds": 83.46120671037163
+    },
+    {
+      "home_goals": 4,
+      "away_goals": 2,
+      "score": "4-2",
+      "probability": 0.009871321100998046,
+      "percentage": 0.9871321100998045,
+      "implied_odds": 101.30356309642227
+    },
+    {
+      "home_goals": 3,
+      "away_goals": 3,
+      "score": "3-3",
+      "probability": 0.0084264147040207,
+      "percentage": 0.8426414704020699,
+      "implied_odds": 118.6744345163603
+    },
+    {
+      "home_goals": 0,
+      "away_goals": 3,
+      "score": "0-3",
+      "probability": 0.006033968244343786,
+      "percentage": 0.6033968244343786,
+      "implied_odds": 165.72841611113802
+    },
+    {
+      "home_goals": 5,
+      "away_goals": 1,
+      "score": "5-1",
+      "probability": 0.004433495579168829,
+      "percentage": 0.4433495579168829,
+      "implied_odds": 225.55565515810784
+    }
+  ]
+}

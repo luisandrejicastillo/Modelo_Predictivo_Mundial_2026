@@ -1,0 +1,15 @@
+{
+  "rows": 120,
+  "home_mae": 0.9822400404049219,
+  "away_mae": 0.8346651028376666,
+  "home_rmse": 1.2929004284050558,
+  "away_rmse": 1.1277407968004902,
+  "mean_home_uncertainty": 1.0528934750902688,
+  "mean_away_uncertainty": 0.8043158498344098,
+  "teams": 12,
+  "draws": 30,
+  "tune": 30,
+  "chains": 2,
+  "target_accept": 0.9,
+  "inference_data": "C:\\Users\\andre\\Documents\\Prediccion_mundial_2026\\models\\bayesian_expected_goals_inference.nc"
+}

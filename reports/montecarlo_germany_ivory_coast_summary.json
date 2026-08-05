@@ -1,0 +1,19 @@
+{
+  "home_team": "Germany",
+  "away_team": "Ivory Coast",
+  "prediction_source": "bivariate_poisson_xgboost_base",
+  "n_simulations": 10000,
+  "random_seed": 42,
+  "expected_home_goals": 1.1416473750382077,
+  "expected_away_goals": 1.344499257697503,
+  "global_home_xg": 1.7715734410012338,
+  "global_away_xg": 1.1826093108275442,
+  "home_attack_factor": 1.2482518358088548,
+  "away_defense_factor": 0.5162625333122518,
+  "away_attack_factor": 1.5217466952299634,
+  "home_defense_factor": 0.7470968505074127,
+  "recent_matches": 20,
+  "lambda_shared_used": 0.2035195460629326,
+  "lambda_home_independent": 0.938127828975275,
+  "lambda_away_independent": 1.1409797116345703
+}

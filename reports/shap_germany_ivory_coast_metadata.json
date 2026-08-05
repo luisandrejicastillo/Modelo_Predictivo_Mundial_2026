@@ -1,0 +1,8 @@
+{
+  "home_team": "Germany",
+  "away_team": "Ivory Coast",
+  "sample_size": 2000,
+  "predicted_home_goals": 1.7473773956298828,
+  "predicted_away_goals": 0.8165597915649414,
+  "feature_count": 107
+}

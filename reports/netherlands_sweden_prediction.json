@@ -1,0 +1,32 @@
+{
+  "home_team": "Netherlands",
+  "away_team": "Sweden",
+  "xgb_expected_home_goals": 1.4464659690856934,
+  "xgb_expected_away_goals": 0.8733205199241638,
+  "lambda_shared": 0.2035195460629326,
+  "probabilities": [
+    {
+      "outcome": "Victoria local",
+      "team": "Netherlands",
+      "probability": 0.5010160758363325,
+      "percentage": 50.101607583633246
+    },
+    {
+      "outcome": "Empate",
+      "team": "Draw",
+      "probability": 0.2986993615627406,
+      "percentage": 29.869936156274058
+    },
+    {
+      "outcome": "Victoria visitante",
+      "team": "Sweden",
+      "probability": 0.20028456260092703,
+      "percentage": 20.028456260092703
+    }
+  ],
+  "features_shape": [
+    1,
+    107
+  ],
+  "missing_features": 0
+}

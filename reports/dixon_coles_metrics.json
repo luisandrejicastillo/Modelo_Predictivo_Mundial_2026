@@ -1,0 +1,18 @@
+{
+  "weighted_negative_log_likelihood": 2.82548900489966,
+  "home_goal_rmse": 1.615746263451732,
+  "away_goal_rmse": 1.317113856055233,
+  "overall_goal_rmse": 1.4740123638679083,
+  "home_goal_mae": 1.1446005452807804,
+  "away_goal_mae": 0.9164604314882915,
+  "exact_score_accuracy": 0.10351384702526652,
+  "result_accuracy": 0.5573604677037607,
+  "mean_expected_home_goals": 1.5880235510671654,
+  "mean_expected_away_goals": 0.987694723005772,
+  "teams": 336,
+  "matches": 49433,
+  "half_life_days": 1460.0,
+  "iterations": 700,
+  "home_advantage": 0.43118185865664055,
+  "rho": -0.04391973503209118
+}

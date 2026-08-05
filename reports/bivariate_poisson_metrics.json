@@ -1,0 +1,13 @@
+{
+  "rows": 49433,
+  "lambda_shared": 0.20351954606293265,
+  "negative_log_likelihood": 2.6886486149258193,
+  "exact_score_accuracy": 0.16298828717658245,
+  "mean_actual_score_probability": 0.08423841090664871,
+  "btts_mae": 0.472339763111821,
+  "over_2_5_mae": 0.45152030140176586,
+  "observed_goal_covariance": -0.36135134211896547,
+  "implied_goal_covariance": 0.20351954606293265,
+  "prediction_source": "xgboost",
+  "max_goals_matrix": 10
+}
